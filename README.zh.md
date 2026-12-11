@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/libwebp) 中作为 `libwebp` feature 统一维护（`import mcpplibs.mwrap.libwebp;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # libwebp
 
 > 通过 C++23 模块使用 WebP 图像编解码库 libwebp。
